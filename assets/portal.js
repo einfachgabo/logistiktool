@@ -104,7 +104,7 @@
       { titel: 'Anforderungen, Risiken und IT', datei: 'assets/audio/gruber-4-a-planung-it.mp3', dauer: '3:34' },
       { titel: 'Ein Logistikprojekt planen', datei: 'assets/audio/gruber-4-b-projekt.mp3', dauer: '3:34' }
     ] },
-    { id: 'gruber-5',    datei: 'gruber-5-vergabe.html',           fach: 'gruber',   nummer: '3–3.1.4', titel: 'Vergabe von Dienstleistungen & Verträge', desc: 'Outsourcing & Make or Buy, Outsourcing-Phasen, Standardisierung, Internetauktion, Ausschreibung, öffentliches Vergaberecht, Vertragsarten, Liefervertrag, Mustervertrag.', heft: 'assets/hefte/gruber-5-vergabe.pdf', audios: [
+    { id: 'gruber-5',    datei: 'gruber-5-vergabe.html',           fach: 'gruber',   nummer: '3–3.4.5', titel: 'Vergabe von Dienstleistungen & Verträge', desc: 'Outsourcing & Make or Buy, Outsourcing-Phasen, Standardisierung, Internetauktion, Ausschreibung, öffentliches Vergaberecht, Vertragsarten, Liefervertrag, Dienstleisterkompetenzen, Lastenheft, TCO, Nutzwertanalyse, Vergütung, Implementierung und Risikomanagement.', heft: 'assets/hefte/gruber-5-vergabe.pdf', audios: [
       { titel: 'Gespräch · Dienstleister auswählen', datei: 'assets/audio/gespraech-gruber-5-vergabe-elevenlabs.mp3', dauer: '4:56', gesamt: true, stimmen: 'Mara und Jonas · Susi und Christian Plasa' },
       { titel: 'Kurzcheck · Dienstleistung vergeben', datei: 'assets/audio/gespraech-gruber-5-kurzcheck-elevenlabs.mp3', dauer: '1:13', kurzcheck: true, stimmen: 'Mara und Jonas · Susi und Christian Plasa' },
       { titel: 'Make or Buy und Ausschreibung', datei: 'assets/audio/gruber-5-a-outsourcing-elevenlabs.mp3', dauer: '2:56', stimmen: 'Christian Plasa' },
