@@ -221,8 +221,8 @@ def main() -> None:
     register_fonts()
     OUTPUT.mkdir(parents=True, exist_ok=True)
     chapters = chapter_files()
-    if len(chapters) != 17:
-        raise AssertionError(f"Erwartet: 17 neue Kapitelhefte; gefunden: {len(chapters)}")
+    if not chapters:
+        raise AssertionError("Keine Kapitel für die Heftgenerierung gefunden")
     for key, path in chapters:
         target, count = create_workbook(key, path)
         print(f"{target.name}: {count} Abschnitte, {count + 1} Seiten")

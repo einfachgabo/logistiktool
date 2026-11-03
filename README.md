@@ -8,7 +8,7 @@ direkt über GitHub Pages.
 | Datei | Inhalt |
 |---|---|
 | `index.html` | Startseite: Fortschritt je Fach, aktueller Unterrichtsstand, Lernplan, Prüfungsinfos |
-| `plab-1` … `plab-4` | Benedikt Plab – Logistikstruktur, Logistiksysteme, Logistische Abläufe, Leistungsfähigkeit & Strategie |
+| `plab-1` … `plab-5` | Benedikt Plab – Logistikstruktur, Logistiksysteme, Logistische Abläufe, Leistungsfähigkeit & Strategie, Optionen & Entwicklungsauftrag |
 | `gruber-1` … `gruber-5` | Christian Gruber – Konzepte, Beschaffung, Lager/Distribution, Strategie & Projekte, Vergabe & Verträge |
 | `kroul-0`, `kroul-1` | Raphael Kroul – Einführung, Veränderungsprozesse |
 | `gruchala-1` … `gruchala-5` | Kerstin Gruchala – Kommunikation, Personal, Arbeitsrecht, Führung, Ausbildung & Arbeitsschutz |
@@ -18,8 +18,8 @@ direkt über GitHub Pages.
 | `notizen.html` | alle Notizen an einem Ort, Suche, Sicherung |
 | `assets/portal.css` | das gesamte Design |
 | `assets/portal.js` | die Engine: Navigation, Notizen, Lernstand, Quiz, Karteikarten |
-| `assets/audio/` | kurze Hörfolgen, Gespräche zu allen 18 Lernkapiteln, Vertiefungen und drei Lernfahrten |
-| `assets/hefte/` | ausfüllbare Unterrichtshefte als PDF zu allen 18 Lernkapiteln |
+| `assets/audio/` | kurze Hörfolgen, Kapitelgespräche, Vertiefungen und drei Lernfahrten |
+| `assets/hefte/` | ausfüllbare Unterrichtshefte als PDF zu allen 19 fachlichen Lernkapiteln |
 | `podcasts/manuskripte/` | bearbeitbare Texte der Hörfolgen |
 | `podcasts/lesen.html` | lesefreundliche Ansicht der Manuskripte mit PDF-Druck |
 
@@ -79,3 +79,9 @@ Für Resemble AI gibt es `tools/generate_resemble_dialogue.py`. Die vorgewählte
 Die 17 weiteren ausfüllbaren Hefte werden mit `python tools/generate_workbooks.py` aus den Kapitelüberschriften, Kernaussagen und Selbstabfragen des Portals erzeugt. Dafür werden `lxml`, `reportlab` und `pypdf` benötigt. Die PDF-Dateien liegen unter `assets/hefte/` und sind in `KAPITEL_LISTE` beim jeweiligen Kapitel verlinkt. Die bisherige PDF zu Kapitel 1.1 bleibt erhalten.
 
 Bestehende Einzelsprecher-Lesetexte können mit `python tools/generate_elevenlabs_dialogue.py FOLGENNAME --single-voice VOICE_ID` ohne Textänderung neu aufgenommen werden. Der Generator sucht den privaten Schlüssel zuerst unter `~/.codex/elevenlabs.key.txt`, ersatzweise unter `~/OneDrive/Desktop/elevenlabs.key.txt`; `--key-file` überschreibt den Pfad. Die beiden Vergabe-Teile `gruber-5-a-outsourcing` und `gruber-5-b-vertraege` verwenden seit dem 19. Oktober 2026 Christian Plasa.
+
+## Neuer Plab-Teil vom 3. November 2026
+
+`plab-5-optionen-entwicklungsauftrag.html` erschließt die Folien 412 bis 473 (Kapitel 2.2 und 2.3) in zwölf Abschnitten mit 36 Selbstabfragen und vier Übungen. Das Kapitel ist im Register, auf der Startseite und im mobilen Kartentraining erreichbar. Ein eigenes ausfüllbares Lernheft ergänzt den Volltext. Die drei bisherigen Lernfahrten wurden nicht erweitert.
+
+Die neue Kurzwiederholung für Plab 2.2/2.3 liegt als verlinktes Manuskript vor. Die MP3-Erzeugung scheiterte am Sprachdienst (HTTP 403); das Kapitel enthält deshalb keinen Audio-Platzhalter.

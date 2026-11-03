@@ -1,0 +1,21 @@
+Von der Analyse zum Entwicklungsauftrag. Eine kurze Wiederholung zu Plab, Kapitel zwei Punkt zwei und zwei Punkt drei.
+
+Stell dir vor, deine Liefertermintreue fällt. Die Kennzahl zeigt ein Problem. Sie sagt noch nicht, ob du mehr Bestand, einen neuen Lieferanten oder eine bessere Terminabstimmung brauchst. Prüfe zuerst den Befund und mögliche Ursachen. Entwickle dann mehrere Optionen. Vergleiche Wirkung, Kosten, Zeit und Risiken. Eine beschlossene Maßnahme braucht Verantwortliche, Termin und Erfolgskontrolle.
+
+Die Balanced Scorecard verbindet Strategie und Alltag. Plab betrachtet Finanzen, Kunden, Geschäftsprozesse, Lieferanten sowie Lernen und Entwicklung. Zu jedem Ziel gehören eine Messgröße, ein Zielwert, eine Maßnahme und eine Reaktion auf Abweichungen. Kosten je Auftrag allein reichen nicht. Sonst sinken vielleicht die Kosten, während Fehler und Beschwerden steigen.
+
+Frühindikatoren kündigen eine spätere Entwicklung an. Spätindikatoren zeigen eingetretene Ergebnisse. Diese Rolle hängt von deiner Frage ab. Heutige Liefertreue ist ein Ergebnis der bisherigen Arbeit. Sie kann zugleich auf spätere Kundenverluste hinweisen. Eine vermutete Wirkungskette muss überprüft werden. Mehr Training führt nicht automatisch zu weniger Fehlern.
+
+Die A B C Analyse betrachtet Wertbedeutung. Bei Artikeln rechnest du Jahresverbrauch mal Preis. Dann sortierst du absteigend, berechnest die Wertanteile und summierst sie auf. Die Klassen hängen von Daten und gewählten Grenzen ab. Ein B Artikel kann später zum A Artikel werden. Die X Y Z Analyse ergänzt die Planbarkeit des Verbrauchs. Ein teurer, regelmäßig benötigter Artikel braucht andere Maßnahmen als ein teurer Sonderartikel. Bedarfssynchrone Lieferung ist nur sinnvoll, wenn auch Versorgung und Ausfallrisiko passen.
+
+Beim Benchmarking vergleichst du deine Leistung mit einem geeigneten Partner. Planung, Datenbeschaffung, Analyse und Umsetzung gehören zusammen. Vergleiche nur vergleichbare Aufträge und Prozesse. Brauchst du fünfzehn Minuten und der Partner zwölf, beträgt die Lücke drei Minuten. Bezogen auf deine Zeit brauchst du eine Senkung um zwanzig Prozent. Kopiere nicht blind. Untersuche die Ursache und kontrolliere den Erfolg deiner angepassten Lösung.
+
+Gemeinsame Logistikstrategien stimmen Nachschub, Sortiment, Aktionen und Produkteinführungen ab. Gemeinsame Planung und Prognose helfen, wenn Datenbegriffe, Zuständigkeiten und Kapazitäten geklärt sind. Datenübertragung allein ist noch keine Zusammenarbeit.
+
+Vor einer Auslagerung prüfst du Kernkompetenz, Prozessverknüpfung und Komplexität. Niedrige Anbieterpreise sind nur ein Teil der Rechnung. Einführung, Steuerung und ein späterer Wechsel kosten ebenfalls Geld. Intern brauchst du weiter Wissen, um die Leistung beurteilen zu können. Plabs Vergabephasen sind Vorauswahl, Ausschreibungsbearbeitung, Angebotsauswertung, Konzeptpräsentation und Vergabe. Danach muss der Betrieb erst noch erfolgreich anlaufen.
+
+Ein Projekt organisiert diesen Entwicklungsauftrag mit Ziel, Zuständigkeiten, Planung, Kontrolle und Abschluss. Ein Meilenstein ist ein überprüfbarer Zwischenstand. Anbieter ausgewählt bedeutet deshalb noch nicht, dass die neue Retourenbearbeitung zuverlässig arbeitet.
+
+Jetzt zwei Abruffragen. Erstens: Was fehlt einer Kennzahlenliste, damit sie zur Balanced Scorecard wird? Halte kurz an und antworte selbst. Es fehlen insbesondere Strategiebezug, Zielwerte, Maßnahmen und Reaktionen auf Abweichungen.
+
+Zweitens: Warum reicht beim Outsourcing der billigste Stückpreis nicht? Denke erst selbst nach. Weil Leistungsumfang, Qualität, Risiken sowie Einführungs-, Steuerungs- und Wechselkosten die Entscheidung mitbestimmen. Rechenübungen und die ausführlichen Abgrenzungen findest du im neuen Lernkapitel.

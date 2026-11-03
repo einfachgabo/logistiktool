@@ -82,6 +82,7 @@
       { titel: 'Von der Lage zur Strategie', datei: 'assets/audio/plab-4-a-strategieprozess.mp3', dauer: '4:01' },
       { titel: 'Strategie im Alltag umsetzen', datei: 'assets/audio/plab-4-b-umsetzung.mp3', dauer: '3:52' }
     ] },
+    { id: 'plab-5',      datei: 'plab-5-optionen-entwicklungsauftrag.html', fach: 'plab', nummer: '2.2–2.3', titel: 'Optionen & Entwicklungsauftrag', desc: 'Logistik-BSC, Frühindikatoren, ABC-XYZ-Strategien, Benchmarking, Wertaktivitäten, ECR und CPFR, Outsourcing und Projektmanagement.', heft: 'assets/hefte/plab-5-optionen-entwicklungsauftrag.pdf' },
     { id: 'gruber-1',    datei: 'gruber-1-konzepte.html',          fach: 'gruber',   nummer: '1.1–1.11', titel: 'Logistikkonzepte & Analysemethoden', desc: 'Logistikbereiche, Konzept, Wertschöpfung, Belieferung, Benchmarking, SWOT/GAP, Ishikawa, ABC, XYZ, Nachhaltigkeit.', heft: 'assets/hefte/gruber-1-konzepte.pdf', audios: [
       { titel: 'Gespräch · Erst verstehen, dann bauen', datei: 'assets/audio/gespraech-gruber-1-konzept-elevenlabs.mp3', dauer: '6:13', gesamt: true, stimmen: 'Mara und Jonas · Susi und Christian Plasa' },
       { titel: 'Ein Logistikkonzept bauen', datei: 'assets/audio/gruber-1-a-konzept.mp3', dauer: '3:40' },
